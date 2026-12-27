@@ -1,3 +1,7 @@
 one
+<<<<<<< HEAD
 1s hello
 
+=======
+1s
+>>>>>>> refs/remotes/origin/main
